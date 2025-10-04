@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="N Uday Kiran - Full Stack Developer Portfolio. Aspiring Software Development Engineer showcasing projects, skills, and contact info.">
+  <title>N Uday Kiran - Full Stack Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-[#0d1117]/95 backdrop-blur-sm shadow-md">
+    <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-2 flex justify-between items-center">
+      <a href="#home" class="text-lg font-bold text-[#38bdf8] hover:text-white">N UDAY KIRAN</a>
+      <div class="hidden md:flex space-x-6 text-sm">
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#skills" class="hover:underline">Skills</a>
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </div>
+      <button id="mobile-menu-button" class="md:hidden text-gray-300">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+        </svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden bg-[#0d1117] px-2 pt-2 pb-3">
+      <a href="#about" class="block px-3 py-1 text-sm hover:underline">About</a>
+      <a href="#skills" class="block px-3 py-1 text-sm hover:underline">Skills</a>
+      <a href="#projects" class="block px-3 py-1 text-sm hover:underline">Projects</a>
+      <a href="#contact" class="block px-3 py-1 text-sm hover:underline">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="container mx-auto px-4 sm:px-6 lg:px-8 min-h-[70vh] flex items-center justify-center text-center">
+      <div class="max-w-3xl py-10">
+        <p class="text-base text-[#38bdf8] mb-2">Hello, I'm N Uday Kiran</p>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-white mb-3">
+          Aspiring <span class="text-[#38bdf8]"><span id="typed-text" class="typewriter"></span></span>
+        </h1>
+        <p class="text-base text-gray-400 max-w-2xl mx-auto mb-6">
+          Full Stack Developer and Data Analyst with problem-solving skills and a passion for scalable apps.
+        </p>
+        <a href="#projects" class="btn">View My Work</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="section-header mb-8 text-white">About Me</h2>
+      <div class="grid md:grid-cols-2 gap-6 text-sm">
+        <div class="card">
+          <h3 class="text-lg font-bold text-[#38bdf8] mb-3">Education</h3>
+          <div class="space-y-3">
+            <div><p class="font-semibold text-white">B.E. CSE</p><p class="text-gray-400">VTU</p><p class="text-xs text-gray-500">2022 - 2026</p></div>
+            <div><p class="font-semibold text-white">Senior Secondary (XII)</p><p class="text-gray-400">Pramana PU College, Raichur | 84%</p><p class="text-xs text-gray-500">2022</p></div>
+            <div><p class="font-semibold text-white">Secondary (X)</p><p class="text-gray-400">Sri Chaitanya Techno School, Raichur | 78.5%</p><p class="text-xs text-gray-500">2020</p></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="text-lg font-bold text-[#38bdf8] mb-3">Training & Certifications</h3>
+          <div class="space-y-3">
+            <div><p class="font-semibold text-white">Frontend Development</p><p class="text-gray-400">IBM | Aug - Sep 2025</p></div>
+            <div><p class="font-semibold text-white">Java For Beginners</p><p class="text-gray-400">Simplilearn | Jan - Mar 2025</p></div>
+            <div><p class="font-semibold text-white">Generative AI Essentials</p><p class="text-gray-400">Microsoft & LinkedIn | Apr - Oct 2024</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="section-header mb-8 text-white">Technical Skills</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+        <div class="card"><h4 class="font-bold text-white mb-2">Frontend</h4><ul class="space-y-1 text-gray-400"><li>HTML, CSS (Tailwind)</li><li>JavaScript</li><li>React</li><li>Git/GitHub</li></ul></div>
+        <div class="card"><h4 class="font-bold text-white mb-2">Core Programming</h4><ul class="space-y-1 text-gray-400"><li>Java</li><li>Python</li><li>DSA</li><li>SQL Basics</li></ul></div>
+        <div class="card"><h4 class="font-bold text-white mb-2">AI & Data</h4><ul class="space-y-1 text-gray-400"><li>AI/ML</li><li>Data Analysis</li><li>Generative AI</li></ul></div>
+        <div class="card"><h4 class="font-bold text-white mb-2">Tools</h4><ul class="space-y-1 text-gray-400"><li>OOP</li><li>System Design</li><li>Agile</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <h2 class="section-header text-3xl sm:text-4xl font-bold mb-12 text-white">Featured Projects</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="card">
+          <h3 class="text-xl sm:text-2xl font-bold text-[#38bdf8] mb-1">Voice Controlled To-do List</h3>
+          <p class="text-xs sm:text-sm text-gray-500 mb-2">Nov 2024 - Feb 2025</p>
+          <div class="flex flex-wrap gap-1 sm:gap-2 mb-3">
+            <span class="px-2 py-0.5 bg-cyan-900/50 text-[#38bdf8] rounded-full text-xs sm:text-sm">HTML5</span>
+            <span class="px-2 py-0.5 bg-cyan-900/50 text-[#38bdf8] rounded-full text-xs sm:text-sm">CSS3</span>
+            <span class="px-2 py-0.5 bg-cyan-900/50 text-[#38bdf8] rounded-full text-xs sm:text-sm">JavaScript</span>
+          </div>
+          <ul class="list-disc list-inside text-gray-400 space-y-1 text-xs sm:text-sm">
+            <li>Voice-based task management using Web Speech API</li>
+            <li>Responsive design for mobile and desktop</li>
+            <li>CRUD operations on tasks with natural language commands</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="text-xl sm:text-2xl font-bold text-[#38bdf8] mb-1">Personal Expenses Tracker</h3>
+          <p class="text-xs sm:text-sm text-gray-500 mb-2">Apr 2025 - Jul 2025</p>
+          <div class="flex flex-wrap gap-1 sm:gap-2 mb-3">
+            <span class="px-2 py-0.5 bg-cyan-900/50 text-[#38bdf8] rounded-full text-xs sm:text-sm">Java</span>
+            <span class="px-2 py-0.5 bg-cyan-900/50 text-[#38bdf8] rounded-full text-xs sm:text-sm">OOP</span>
+            <span class="px-2 py-0.5 bg-cyan-900/50 text-[#38bdf8] rounded-full text-xs sm:text-sm">File Handling</span>
+          </div>
+          <ul class="list-disc list-inside text-gray-400 space-y-1 text-xs sm:text-sm">
+            <li>Record and categorize daily expenses</li>
+            <li>Persistent data storage with file handling</li>
+            <li>Monthly report generation and tracking trends</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="section-header mb-8 text-white">Get In Touch</h2>
+      <div class="card max-w-lg mx-auto text-center p-6">
+        <p class="text-sm text-gray-300 mb-4">Seeking opportunities as an SDE. Let’s build something scalable!</p>
+        <div class="space-y-3">
+          <a href="mailto:udaykiran.uk19@gmail.com" class="btn block">Send Email</a>
+          <a href="https://www.linkedin.com/in/uday-kiran-n-250892259" target="_blank" class="btn block bg-gray-700 hover:bg-gray-600 text-white">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025. N Uday Kiran. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
